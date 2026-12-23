@@ -65,3 +65,6 @@ Welcome to the official repository of **BrownTree**. This archive explores the h
 ---
 
 *© 2024 BrownTree. All rights reserved.*
+
+---
+*Personal Utility:* [TTC 1-Tap SMS Stop Checker](home.html)
