@@ -1,10 +1,9 @@
-<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TTC SMS Stop Checker – Woodbine & Mortimer</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1-Tap Transit Checker – TTC &amp; GO V2.0</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -14,9 +13,24 @@
       padding: 16px;
       line-height: 1.45;
     }
-    .container { max-width: 500px; margin: 0 auto; }
-    h1 { font-size: 1.45rem; margin: 0 0 4px 0; color: #ffffff; }
-    .subtitle { font-size: 0.92rem; color: #bbbbbb; margin-bottom: 14px; }
+
+    .container {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 1.45rem;
+      margin: 0 0 4px;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      font-size: 0.92rem;
+      color: #bbbbbb;
+      margin-bottom: 14px;
+    }
+
     .rules-box {
       background: #1c2532;
       border-left: 4px solid #60a5fa;
@@ -25,9 +39,20 @@
       margin-bottom: 18px;
       font-size: 0.95rem;
     }
-    .rules-box strong { color: #93c5fd; }
-    .rules-box ul { margin: 6px 0 0 0; padding-left: 18px; }
-    .rules-box li { margin-bottom: 6px; }
+
+    .rules-box strong {
+      color: #93c5fd;
+    }
+
+    .rules-box ul {
+      margin: 6px 0 0;
+      padding-left: 18px;
+    }
+
+    .rules-box li {
+      margin-bottom: 6px;
+    }
+
     .route-header {
       background: #d9232e;
       color: #ffffff;
@@ -35,8 +60,13 @@
       font-size: 1.05rem;
       padding: 8px 12px;
       border-radius: 8px;
-      margin: 16px 0 8px 0;
+      margin: 16px 0 8px;
     }
+
+    .route-header.go-transit {
+      background: #00853e;
+    }
+
     .stop-btn {
       display: flex;
       justify-content: space-between;
@@ -50,11 +80,19 @@
       text-decoration: none;
       font-size: 1rem;
     }
-    .stop-btn:active { background: #2e2e2e; }
-    .stop-name { font-weight: 600; padding-right: 10px; }
+
+    .stop-btn:active {
+      background: #2e2e2e;
+    }
+
+    .stop-name {
+      font-weight: 600;
+      padding-right: 10px;
+    }
+
     .stop-badge {
       background: #2b2b2b;
-      border: 1px solid #555;
+      border: 1px solid #555555;
       color: #4ade80;
       font-weight: bold;
       padding: 5px 10px;
@@ -62,18 +100,23 @@
       font-size: 0.95rem;
       white-space: nowrap;
     }
+
+    .stop-badge.go-badge {
+      color: #86efac;
+    }
+
     .footer-note {
       text-align: center;
       font-size: 0.85rem;
-      color: #999;
+      color: #999999;
       margin-top: 18px;
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <h1>💬 1-Tap TTC Bus Text</h1>
-    <div class="subtitle">Tap any stop to open Messages pre-filled for 898882</div>
+    <h1>💬 1-Tap Transit Checker V2.0</h1>
+    <div class="subtitle">Tap a TTC stop to text 898882, or tap GO Train for live times</div>
 
     <div class="rules-box">
       <strong>Quick Decision Rules:</strong>
@@ -129,144 +172,7 @@
       <span class="stop-badge">Text 14804 →</span>
     </a>
 
-    <div class="footer-note">
-      Works offline via SMS (898882) • Woodbine &amp; Mortimer
-    </div>
-  </div>
-</body>
-</html>
-=======
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TTC SMS Stop Checker – Woodbine & Mortimer</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #121212;
-      color: #f5f5f5;
-      margin: 0;
-      padding: 16px;
-      line-height: 1.45;
-    }
-    .container { max-width: 500px; margin: 0 auto; }
-    h1 { font-size: 1.45rem; margin: 0 0 4px 0; color: #ffffff; }
-    .subtitle { font-size: 0.92rem; color: #bbbbbb; margin-bottom: 14px; }
-    .rules-box {
-      background: #1c2532;
-      border-left: 4px solid #60a5fa;
-      border-radius: 8px;
-      padding: 12px 14px;
-      margin-bottom: 18px;
-      font-size: 0.95rem;
-    }
-    .rules-box strong { color: #93c5fd; }
-    .rules-box ul { margin: 6px 0 0 0; padding-left: 18px; }
-    .rules-box li { margin-bottom: 6px; }
-    .route-header {
-      background: #d9232e;
-      color: #ffffff;
-      font-weight: bold;
-      font-size: 1.05rem;
-      padding: 8px 12px;
-      border-radius: 8px;
-      margin: 16px 0 8px 0;
-    }
-    .stop-btn {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #1e1e1e;
-      border: 1px solid #383838;
-      border-radius: 10px;
-      padding: 14px;
-      margin-bottom: 8px;
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 1rem;
-    }
-    .stop-btn:active { background: #2e2e2e; }
-    .stop-name { font-weight: 600; padding-right: 10px; }
-    .stop-badge {
-      background: #2b2b2b;
-      border: 1px solid #555;
-      color: #4ade80;
-      font-weight: bold;
-      padding: 5px 10px;
-      border-radius: 6px;
-      font-size: 0.95rem;
-      white-space: nowrap;
-    }
-    .footer-note {
-      text-align: center;
-      font-size: 0.85rem;
-      color: #999;
-      margin-top: 18px;
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <h1>💬 1-Tap TTC Bus Text</h1>
-    <div class="subtitle">Tap any stop to open Messages pre-filled for 898882</div>
-
-    <div class="rules-box">
-      <strong>Quick Decision Rules:</strong>
-      <ul>
-        <li><strong>@ Main Stn:</strong> If Mortimer 62 is &gt; 8 min, take Cosburn 87 or stay on subway.</li>
-        <li><strong>@ Broadview Stn:</strong> If Mortimer 62 is &gt; 6 min, take Cosburn 87 (or if 87 is &gt; 4 min, stay on subway to Woodbine).</li>
-      </ul>
-    </div>
-
-    <div class="route-header">🚌 Mortimer 62 Bus</div>
-    <a class="stop-btn" href="sms:898882?body=14739">
-      <span class="stop-name">Main Stn</span>
-      <span class="stop-badge">Text 14739 →</span>
-    </a>
-    <a class="stop-btn" href="sms:898882?body=14635">
-      <span class="stop-name">Broadview Stn</span>
-      <span class="stop-badge">Text 14635 →</span>
-    </a>
-    <a class="stop-btn" href="sms:898882?body=5794">
-      <span class="stop-name">Woodbine West (to Broadview Stn)</span>
-      <span class="stop-badge">Text 5794 →</span>
-    </a>
-    <a class="stop-btn" href="sms:898882?body=5795">
-      <span class="stop-name">Woodbine East (to Main Stn)</span>
-      <span class="stop-badge">Text 5795 →</span>
-    </a>
-
-    <div class="route-header">🚌 Cosburn 87 Bus</div>
-    <a class="stop-btn" href="sms:898882?body=14638">
-      <span class="stop-name">Broadview Stn</span>
-      <span class="stop-badge">Text 14638 →</span>
-    </a>
-    <a class="stop-btn" href="sms:898882?body=9456">
-      <span class="stop-name">Woodbine East (to Main Stn)</span>
-      <span class="stop-badge">Text 9456 →</span>
-    </a>
-    <a class="stop-btn" href="sms:898882?body=14738">
-      <span class="stop-name">Main Stn</span>
-      <span class="stop-badge">Text 14738 →</span>
-    </a>
-    <a class="stop-btn" href="sms:898882?body=9462">
-      <span class="stop-name">Woodbine West (to Broadview Stn)</span>
-      <span class="stop-badge">Text 9462 →</span>
-    </a>
-
-    <div class="route-header">🚌 Woodbine 91 / 93 Bus</div>
-    <a class="stop-btn" href="sms:898882?body=3204">
-      <span class="stop-name">Sammon South (to Woodbine Stn)</span>
-      <span class="stop-badge">Text 3204 →</span>
-    </a>
-    <a class="stop-btn" href="sms:898882?body=14804">
-      <span class="stop-name">Woodbine Stn</span>
-      <span class="stop-badge">Text 14804 →</span>
-    </a>
-
-<div class="route-header go-transit">🚆 Lakeshore West GO Train</div>
+    <div class="route-header go-transit">🚆 Lakeshore West GO Train</div>
     <a class="stop-btn" href="https://www.gotracker.ca/gotracker/mobile/UnionDeparture/LW/CL" target="_blank" rel="noopener">
       <span class="stop-name">Union Stn → Clarkson GO</span>
       <span class="stop-badge go-badge">Live Board →</span>
@@ -276,11 +182,9 @@
       <span class="stop-badge go-badge">Live Board →</span>
     </a>
 
-
     <div class="footer-note">
-      Works offline via SMS (898882) • Woodbine &amp; Mortimer
+      TTC works offline via SMS (898882) • GO Tracker uses mobile data
     </div>
   </div>
 </body>
 </html>
->>>>>>> d009f0fe31679e78791580046a4f16edd0509db8
